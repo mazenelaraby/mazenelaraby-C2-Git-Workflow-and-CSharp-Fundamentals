@@ -24,6 +24,23 @@ if (isValid)
 
     // Commission (T3)
     decimal targetAchievement = (NetSales / monthlySalesTarget) * 100;
+    decimal commissionRate = 0;
+    if (targetAchievement < 50)
+    {
+        commissionRate = 0;
+    }
+    else if (targetAchievement < 100)
+    {
+        commissionRate = 2;
+    }
+    else if (targetAchievement < 150)
+    {
+        commissionRate = 5;
+    }
+    else if (targetAchievement >= 150)
+    {
+        commissionRate = 8;
+    }
 
     // Return Rate + Penalty (T4)
 
