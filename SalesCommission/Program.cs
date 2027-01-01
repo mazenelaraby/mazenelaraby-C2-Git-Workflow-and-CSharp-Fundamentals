@@ -35,6 +35,11 @@ else if (returnedProductsValue > grossMonthlySalary)
     isValid = false;
     errorMassage = "Returned products value cannot exceed gross sales.";
 }
+else if (monthlySalesTarget <= 0)
+{
+    isValid = false;
+    errorMassage = "Monthly target must be greater than zero.";
+}
 if (isValid)
 {
     // ========== CALCULATIONS ==========
