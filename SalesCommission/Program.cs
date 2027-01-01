@@ -1,4 +1,6 @@
 ﻿// ==========EMPLOYEE DATA===========
+using System.ComponentModel;
+
 string employeeName = "Mona Adel";
 decimal basicMonthlySalary = 8000;
 decimal grossMonthlySalary = 210000;
@@ -21,6 +23,7 @@ if (isValid)
     decimal NetSales = grossMonthlySalary - returnedProductsValue;
 
     // Commission (T3)
+    decimal targetAchievement = (NetSales / monthlySalesTarget) * 100;
 
     // Return Rate + Penalty (T4)
 
@@ -30,6 +33,7 @@ if (isValid)
     // ========== REPORT ==========
 
     // All the Console.WriteLine lines
+
 }
 else
 {
