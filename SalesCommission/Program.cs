@@ -1,6 +1,4 @@
 ﻿// ==========EMPLOYEE DATA===========
-using System.Runtime.CompilerServices;
-
 string employeeName = "Mona Adel";
 decimal basicMonthlySalary = 8000;
 decimal grossMonthlySalary = 210000;
@@ -49,6 +47,24 @@ if (isValid)
     decimal NetSales = grossMonthlySalary - returnedProductsValue;
 
     // Commission (T3)
+    decimal targetAchievement = (NetSales / monthlySalesTarget) * 100;
+    decimal commissionRate = 0;
+    if (targetAchievement < 50)
+    {
+        commissionRate = 0;
+    }
+    else if (targetAchievement < 100)
+    {
+        commissionRate = 2;
+    }
+    else if (targetAchievement < 150)
+    {
+        commissionRate = 5;
+    }
+    else if (targetAchievement >= 150)
+    {
+        commissionRate = 8;
+    }
 
     // Return Rate + Penalty (T4)
 
@@ -58,6 +74,7 @@ if (isValid)
     // ========== REPORT ==========
 
     // All the Console.WriteLine lines
+
 }
 else
 {
