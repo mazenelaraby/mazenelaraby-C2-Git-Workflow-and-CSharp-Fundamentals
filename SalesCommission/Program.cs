@@ -87,6 +87,9 @@ if (isValid)
     // ========== REPORT ==========
 
 
+    Console.WriteLine("===========SALES REPORT===========");
+    Console.WriteLine($"Employee Name : {employeeName}");
+    Console.WriteLine($"Basic Salary : {basicMonthlySalary}");
 
 }
 else
