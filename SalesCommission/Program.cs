@@ -21,7 +21,7 @@ if (basicMonthlySalary < 0)
 else if (grossMonthlySalary < 0)
 {
     isValid = false;
-    errorMessage = "Gross sales vannot be negative.";
+    errorMessage = "Gross sales cannot be negative.";
 }
 else if (returnedProductsValue < 0)
 {
