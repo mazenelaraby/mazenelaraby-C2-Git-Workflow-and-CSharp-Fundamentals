@@ -90,12 +90,14 @@ if (isValid)
     Console.WriteLine("===========SALES REPORT===========");
     Console.WriteLine($"Employee Name : {employeeName}");
     Console.WriteLine($"Basic Salary : {basicMonthlySalary} EGP");
+    Console.WriteLine("==================================");
     Console.WriteLine($"Gross Sales : {grossMonthlySalary} EGP");
     Console.WriteLine($"Returned Products : {returnedProductsValue} EGP");
     Console.WriteLine($"Net Sales : {NetSales} EGP");
     Console.WriteLine($"Monthly Target : {monthlySalesTarget} EGP");
     Console.WriteLine($"Target Achievement : {targetAchievement} %");
     Console.WriteLine($"Return Rate : {returnRate}%");
+    Console.WriteLine("==================================");
     Console.WriteLine($"Commission Rate : {commissionRate}%");
     Console.WriteLine($"Original Commission : {originalCommission} EGP");
     Console.WriteLine($"Commission Deduction : {deducation} EGP");
