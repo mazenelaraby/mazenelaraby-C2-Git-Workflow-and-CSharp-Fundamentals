@@ -66,8 +66,14 @@ if (isValid)
         commissionRate = 8;
     }
 
+    decimal returnRate = 0;
+    if (grossMonthlySalary != 0)
+    {
+        returnRate = Math.Round((returnedProductsValue / grossMonthlySalary) * 100, 2);
+    }
 
-    decimal returnRate = Math.Round((returnedProductsValue / grossMonthlySalary) * 100, 2);
+
+
 
     decimal originalCommission = NetSales * commissionRate;
 
