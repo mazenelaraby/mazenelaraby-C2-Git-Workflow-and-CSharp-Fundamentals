@@ -66,6 +66,19 @@ if (isValid)
         commissionRate = 8;
     }
 
+
+    decimal returnRate = Math.Round((returnedProductsValue / grossMonthlySalary) * 100, 2);
+
+    decimal originalCommission = NetSales * commissionRate;
+
+    decimal deducation = 0;
+
+    if (returnRate > 10)
+    {
+        deducation = originalCommission * (50 * 100);
+    }
+    decimal finalCommission = originalCommission - deducation;
+
     // Return Rate + Penalty (T4)
 
     // Bonus + Final Compensation (T5)
@@ -73,7 +86,7 @@ if (isValid)
 
     // ========== REPORT ==========
 
-    // All the Console.WriteLine lines
+
 
 }
 else
